@@ -5,7 +5,7 @@ using UnityEngine;
 public class BulletShootScript : MonoBehaviour
 {
     private float speed = 170f;
-    private float lifetime = 1f;
+    private float lifetime = 5f;
     private float homingStrength = 10f;
     private float detectionRadius = 8f;
 

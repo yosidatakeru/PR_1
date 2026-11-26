@@ -5,7 +5,7 @@ using UnityEngine;
 public class PlayerShooting : MonoBehaviour
 {
     public GameObject Bullet;
-    int bulletNext = 4;
+    int bulletNext = 10;
 
     private int timeUntilNextShot = 0;
     private PlayerController playerController;
