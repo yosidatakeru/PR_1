@@ -33,25 +33,25 @@ MonoBehaviour:
     value: 1
   intensity:
     overrideState: 1
-    value: 1
+    value: 10
   threshold:
     overrideState: 1
     value: 1
   softKnee:
     overrideState: 1
-    value: 0.13
+    value: 1
   clamp:
     overrideState: 0
     value: 65472
   diffusion:
     overrideState: 1
-    value: 1
+    value: 4.71
   anamorphicRatio:
     overrideState: 0
     value: 0
   color:
-    overrideState: 1
-    value: {r: 0.3245283, g: 0.8113208, b: 0.3742577, a: 1}
+    overrideState: 0
+    value: {r: 0, g: 1024, b: 0, a: 1}
   fastMode:
     overrideState: 0
     value: 0
