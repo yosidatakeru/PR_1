@@ -9,7 +9,7 @@ Material:
   m_PrefabAsset: {fileID: 0}
   m_Name: Spark Material 1
   m_Shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
-  m_Parent: {fileID: 2100000, guid: 83c3d836b8755dc4696bc6f57705388a, type: 2}
+  m_Parent: {fileID: 2100000, guid: 5cd9438cfc890cb4399b4ce3b5c1c758, type: 2}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
   - _ALPHABLEND_ON
@@ -34,8 +34,8 @@ Material:
     m_Ints: []
     m_Floats: []
     m_Colors:
-    - _Color: {r: 0, g: 0, b: 0, a: 1}
-    - _EmissionColor: {r: 3.423974, g: 0, b: 0.031869877, a: 1}
+    - _Color: {r: 0.9339623, g: 0.39332023, b: 0.10044494, a: 1}
+    - _EmissionColor: {r: 3.228913, g: 0.012184337, b: 0.012184337, a: 1}
   m_BuildTextureStacks: []
 --- !u!114 &6200155833682866408
 MonoBehaviour:

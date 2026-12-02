@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: -7721963126971232151}
   - component: {fileID: 4870662151866810232}
   - component: {fileID: -3800774878798542071}
-  - component: {fileID: 7450122688558635207}
+  - component: {fileID: 4582233868484621834}
   m_Layer: 7
   m_Name: Bullet 1
   m_TagString: Bullet
@@ -34,7 +34,7 @@ Transform:
   m_GameObject: {fileID: 6875484042809996762}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.92466, y: -4.055411, z: -2.48}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -109,7 +109,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.53
+  m_Radius: 0.27201492
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!54 &3069233405715183946
 Rigidbody:
@@ -295,7 +295,7 @@ MonoBehaviour:
   blendDistance: 0
   weight: 1
   priority: 0
---- !u!114 &7450122688558635207
+--- !u!114 &4582233868484621834
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -307,4 +307,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ae077708516dbb547abe336eb7946ebc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bulletEffect: {fileID: 9159369344678180401, guid: 59540c23e0849a243815bc940ef6a9fe, type: 3}
+  bulletEffect: {fileID: 8713293841539495615, guid: 59540c23e0849a243815bc940ef6a9fe, type: 3}
+  particlePosition: {x: 0, y: 0, z: 0}

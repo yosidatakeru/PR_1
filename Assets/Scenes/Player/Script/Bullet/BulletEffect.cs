@@ -1,25 +1,35 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class BulletEffect : MonoBehaviour
 {
-    // Start is called before the first frame update
-
-    public ParticleSystem bulletEffect;
-
-
-    // Update is called once per frame
-    void Update()
-    {
-
-    }
+    [SerializeField] private GameObject bulletEffect;
+    [SerializeField] private Vector3 particlePosition = Vector3.zero;
 
     private void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.CompareTag("EnemyWoll"))
         {
-            bulletEffect.Play();
+            Instantiate(
+                bulletEffect,
+                new Vector3(
+                    transform.position.x,
+                    transform.position.y + particlePosition.y,
+                    transform.position.z
+                ),
+                Quaternion.identity
+            );
+        }
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            Instantiate(
+                bulletEffect,
+                new Vector3(
+                    transform.position.x,
+                    transform.position.y + particlePosition.y,
+                    transform.position.z
+                ),
+                Quaternion.identity
+            );
         }
     }
 }
